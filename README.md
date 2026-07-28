@@ -170,15 +170,4 @@ separately.
 
 ---
 
-## What's Not Implemented
-
-From the original project scope, deliberately left out (see the doc's
-"Future Improvements" section for the full list):
-
-- Incremental indexing (currently a full rebuild on every load)
-- Distributed indexing across multiple machines
-- Semantic/vector search
-- A web frontend (the REST API is ready to be consumed by one)
-
----
 
