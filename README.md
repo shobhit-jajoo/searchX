@@ -182,10 +182,3 @@ From the original project scope, deliberately left out (see the doc's
 
 ---
 
-## Resume Line
-
-> Developed a high-performance full-text search engine in C++17 with an
-> inverted index, BM25 ranking, trie-based autocomplete, phrase search,
-> fuzzy matching (Levenshtein distance), multithreaded indexing, an LRU
-> cache, and a REST API built on raw POSIX sockets — verified
-> thread-safety with ThreadSanitizer under concurrent load.
