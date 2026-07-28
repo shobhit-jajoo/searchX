@@ -1,0 +1,2 @@
+Artificial Intelligence is transforming healthcare. Machine learning models can now
+detect diseases earlier than traditional methods and assist doctors with diagnosis.

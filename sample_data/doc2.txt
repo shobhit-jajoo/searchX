@@ -1,0 +1,2 @@
+Machine learning is a subset of artificial intelligence that focuses on algorithms
+which improve automatically through experience and data.

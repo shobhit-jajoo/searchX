@@ -1,0 +1,2 @@
+Deep learning uses neural networks with many layers to model complex patterns in
+images, text, and audio, powering modern computer vision and speech recognition.
